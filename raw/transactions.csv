@@ -1,0 +1,7 @@
+id,customer,region,amount,status
+1,Alice,North,450.00,completed
+2,Bob,South,820.50,pending
+3,Charlie,North,150.00,completed
+4,Diana,East,0.00,failed
+5,Eve,South,1200.00,completed
+6,Frank,North,330.75,pending

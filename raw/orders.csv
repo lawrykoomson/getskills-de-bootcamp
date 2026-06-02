@@ -1,0 +1,12 @@
+id,customer_id,product,amount,status
+1,1,Laptop,1200.00,completed
+2,2,Phone,800.00,PENDING
+3,3,,150.00,completed
+4,4,Tablet,0.00,failed
+5,5,Laptop,1200.00,completed
+6,6,Phone,,pending
+7,7,Monitor,450.00,COMPLETED
+8,8,Keyboard,75.00,completed
+9,9,Mouse,,pending
+10,10,Headphones,200.00,completed
+5,5,Laptop,1200.00,completed

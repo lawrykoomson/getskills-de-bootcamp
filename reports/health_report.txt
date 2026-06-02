@@ -1,0 +1,13 @@
+=== Pipeline Health Report ===
+Generated: Mon May 11 01:34:48 BST 2026
+
+--- Total Log Lines ---
+15 logs/pipeline.log
+
+--- Log Level Counts ---
+      2 ERROR
+     10 INFO
+      3 WARN
+
+--- First ERROR Timestamp ---
+2026-02-11 07:00:30

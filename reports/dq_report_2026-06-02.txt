@@ -1,0 +1,29 @@
+=== Data Quality Report ===
+Date: 2026-06-02
+Directory: /home/lawrence/de-pipeline/raw
+──────────────────────────────
+File:         customers.csv
+Rows:         11
+Empty fields: 1
+Duplicates:   1
+Verdict:      FAIL
+──────────────────────────────
+File:         orders.csv
+Rows:         11
+Empty fields: 3
+Duplicates:   1
+Verdict:      FAIL
+──────────────────────────────
+File:         products.csv
+Rows:         11
+Empty fields: 0
+Duplicates:   1
+Verdict:      FAIL
+──────────────────────────────
+File:         transactions.csv
+Rows:         6
+Empty fields: 0
+Duplicates:   0
+Verdict:      PASS
+──────────────────────────────
+Archive: dq_archive_2026-06-02.tar.gz

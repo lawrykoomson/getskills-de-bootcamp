@@ -1,0 +1,12 @@
+id,name,category,price,stock
+1,laptop,electronics,1200.00,50
+2,phone,electronics,800.00,120
+3,tablet,electronics,450.00,75
+4,monitor,electronics,350.00,30
+5,keyboard,accessories,75.00,200
+6,mouse,accessories,25.00,350
+7,headphones,electronics,200.00,90
+8,webcam,accessories,100.00,60
+9,speaker,electronics,150.00,40
+10,charger,accessories,30.00,500
+2,phone,electronics,800.00,120

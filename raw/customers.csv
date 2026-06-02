@@ -1,0 +1,12 @@
+id,name,region,email
+1,Alice,North,alice@email.com
+2,Bob,SOUTH,bob@email.com
+3,Charlie,north,charlie@email.com
+4,Diana,East,diana@email.com
+5,Eve,South,eve@email.com
+6,Frank,NORTH,,
+7,Grace,East,grace@email.com
+8,Henry,South,henry@email.com
+9,Iris,north,iris@email.com
+10,James,East,james@email.com
+2,Bob,SOUTH,bob@email.com

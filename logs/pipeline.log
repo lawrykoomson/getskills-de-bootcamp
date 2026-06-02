@@ -1,0 +1,58 @@
+2026-02-11 07:00:01 INFO [EXTRACT] Pipeline started
+2026-02-11 07:00:03 INFO [EXTRACT] Connecting to source database
+2026-02-11 07:00:05 INFO [EXTRACT] Extracted 15420 rows from customers table
+2026-02-11 07:00:08 WARN [EXTRACT] Null values found in column: email
+2026-02-11 07:00:10 WARN [EXTRACT] Duplicate records detected: 42 rows
+2026-02-11 07:00:15 INFO [TRANSFORM] Starting data transformation
+2026-02-11 07:00:20 INFO [TRANSFORM] Applied schema validation
+2026-02-11 07:00:25 WARN [TRANSFORM] 3 rows failed validation and were dropped
+2026-02-11 07:00:30 ERROR [TRANSFORM] Failed to parse date format in column: created_at
+2026-02-11 07:00:35 INFO [TRANSFORM] Transformation complete: 15375 rows ready
+2026-02-11 07:00:40 INFO [LOAD] Connecting to data warehouse
+2026-02-11 07:00:45 ERROR [LOAD] Failed to connect to warehouse: timeout
+2026-02-11 07:00:50 INFO [LOAD] Retrying connection...
+2026-02-11 07:00:55 INFO [LOAD] Connection restored
+2026-02-11 07:01:00 INFO [LOAD] Loaded 15375 rows successfully
+2026-05-19 21:04:51 [ERROR] No filename provided. Usage: ./ingest.sh <filename>
+2026-05-19 21:04:51 [ERROR] File not found: /home/lawrence/de-pipeline/raw/missing.csv
+2026-05-19 21:04:51 [INFO] Starting ingestion of sales.csv
+2026-05-19 21:04:51 [INFO] Row count: 2
+2026-05-19 21:04:51 [INFO] Ingestion complete. 2 rows processed.
+2026-05-19 23:11:18 [INFO] Starting validation of all CSV files in raw/
+2026-05-19 23:11:18 [INFO] PASS — customers.csv
+2026-05-19 23:11:18 [WARN] FAIL — empty_data.csv is empty
+2026-05-19 23:11:18 [INFO] PASS — orders.csv
+2026-05-19 23:11:18 [WARN] FAIL — products.csv is empty
+2026-05-19 23:11:18 [WARN] FAIL — sample_data.csv is empty
+2026-05-19 23:11:18 [WARN] FAIL — test.csv is empty
+2026-05-19 23:11:18 [INFO] Validation complete
+2026-05-19 23:11:18 [INFO] Starting batch processing
+2026-05-19 23:11:18 [INFO] PROCESSED — customers.csv moved to processed/
+2026-05-19 23:11:18 [INFO] Generating batch report
+2026-05-19 23:11:18 [INFO] Total processed: 2
+2026-05-19 23:11:18 [INFO] Total rejected:  0
+2026-05-19 23:11:18 [INFO] Total rows:      4
+2026-05-19 23:11:18 [INFO] Report complete
+2026-05-19 23:12:08 [INFO] Starting batch processing
+2026-05-19 23:12:08 [WARN] REJECTED — empty_data.csv moved to rejected/
+2026-05-19 23:12:08 [INFO] PROCESSED — orders.csv moved to processed/
+2026-05-19 23:12:08 [WARN] REJECTED — products.csv moved to rejected/
+2026-05-19 23:12:08 [WARN] REJECTED — sample_data.csv moved to rejected/
+2026-05-19 23:12:08 [WARN] REJECTED — test.csv moved to rejected/
+2026-05-19 23:12:08 [INFO] Batch processing complete
+2026-05-19 23:12:08 [INFO] Generating batch report
+2026-05-19 23:12:08 [INFO] Total processed: 3
+2026-05-19 23:12:08 [INFO] Total rejected:  4
+2026-05-19 23:12:08 [INFO] Total rows:      7
+2026-05-19 23:12:08 [INFO] Report complete
+2026-06-02 00:39:23 [INFO] Starting DQ audit on: /home/lawrence/de-pipeline/raw
+2026-06-02 00:39:23 [INFO] customers.csv → rows:11 empty:1 dupes:1 verdict:FAIL
+2026-06-02 00:39:23 [INFO] Cleaned copy: customers_cleaned.csv
+2026-06-02 00:39:23 [INFO] orders.csv → rows:11 empty:3 dupes:1 verdict:FAIL
+2026-06-02 00:39:23 [INFO] Cleaned copy: orders_cleaned.csv
+2026-06-02 00:39:23 [INFO] products.csv → rows:11 empty:0 dupes:1 verdict:FAIL
+2026-06-02 00:39:23 [INFO] Cleaned copy: products_cleaned.csv
+2026-06-02 00:39:23 [INFO] transactions.csv → rows:6 empty:0 dupes:0 verdict:PASS
+2026-06-02 00:39:23 [INFO] Cleaned copy: transactions_cleaned.csv
+2026-06-02 00:39:23 [INFO] Archive created: dq_archive_2026-06-02.tar.gz
+2026-06-02 00:39:23 [INFO] Audit complete. Report: /home/lawrence/de-pipeline/reports/dq_report_2026-06-02.txt
